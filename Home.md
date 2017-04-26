@@ -10,3 +10,14 @@
 ![img_0489](https://cloud.githubusercontent.com/assets/26981156/25446418/547a581e-2a66-11e7-853b-ed031c05cbfa.JPG)
 ![img_0490](https://cloud.githubusercontent.com/assets/26981156/25446421/548d4456-2a66-11e7-8ab1-d3369d9af843.JPG)
 ![img_0491](https://cloud.githubusercontent.com/assets/26981156/25446420/5487f24e-2a66-11e7-801e-aff992e26966.JPG)
+
+Step by step instructions for the installation
+* Create new virtual machine
+* Specify the generation
+* Choose an external internet connection
+* Create a virtual hard disk and name it
+* Install the operating system
+* Choose the Ubuntu image file
+* Run the program then start it
+* Follow the guidelines for ubuntu installation
+
